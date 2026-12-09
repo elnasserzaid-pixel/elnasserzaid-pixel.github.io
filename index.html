@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zaid Elnasser</title>
+<meta name="description" content="Zaid Elnasser builds simulators and hardware. CEO of Veridien, co-founder of Lazzco Rocketry, chemistry pre-med at Cornell.">
+<meta property="og:title" content="Zaid Elnasser">
+<meta property="og:image" content="media/panasci.webp">
+<link rel="icon" href="media/zaid.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--mute:#6b6b6b;--line:#e8e8e8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video,iframe{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
+.page{max-width:1200px;margin:0 auto;padding:48px 24px 64px;display:grid;grid-template-columns:290px minmax(0,1fr);gap:56px}
+
+aside{position:sticky;top:48px;align-self:start}
+.avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 30%;box-shadow:0 0 0 4px #fff,0 0 0 5px var(--line)}
+h1{font-size:28px;font-weight:700;letter-spacing:-.02em;margin:18px 0 10px}
+aside p{margin:0 0 12px;color:#3d3d3d}
+aside p b{color:var(--ink);font-weight:600}
+.mail{font-weight:500;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.mail:hover{border-color:var(--ink)}
+.awards{list-style:none;margin:28px 0 0;padding:0}
+.awards li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.45}
+.awards li:last-child{border-bottom:1px solid var(--line)}
+.awards svg{flex:none;width:17px;height:17px;margin-top:1px;color:#c99a06}
+
+main{display:grid;gap:28px;align-content:start}
+.card{border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.04);overflow:hidden}
+.hero{position:relative;aspect-ratio:16/9;background:#f2f2f2}
+.hero>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.meta{padding:20px 22px 4px}
+.meta .row{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+h2{margin:0;font-size:20px;font-weight:700;letter-spacing:-.015em}
+.meta a{font-size:14px;color:var(--mute);text-decoration:none;white-space:nowrap}
+.meta a:hover{color:var(--ink)}
+.meta p{margin:8px 0 0;color:#3d3d3d;max-width:68ch}
+.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;padding:18px 22px 22px}
+.tiles>*{grid-column:span 2;border-radius:12px;overflow:hidden;background:#f2f2f2;position:relative;aspect-ratio:4/3}
+.tiles>.wide{grid-column:span 3;aspect-ratio:16/9}
+.tiles>.full{grid-column:1/-1;aspect-ratio:16/9}
+.tiles img,.tiles video,.tiles iframe{width:100%;height:100%;object-fit:cover;border:0}
+.tiles a img{transition:transform .4s}
+.tiles a:hover img{transform:scale(1.04)}
+footer{grid-column:2;color:var(--mute);font-size:13px}
+
+@media (max-width:900px){
+  .page{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:36px}
+  aside{position:static}
+  footer{grid-column:1}
+}
+@media (max-width:600px){
+  .page{padding-inline:16px}
+  .meta{padding:16px 16px 2px}
+  .tiles{gap:8px;padding:14px 16px 16px}
+  .tiles>.wide{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){.tiles a img{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+</svg>
+<div class="page">
+  <aside>
+    <img class="avatar" src="media/zaid.webp" alt="Zaid Elnasser" width="84" height="84">
+    <h1>Zaid Elnasser</h1>
+    <p>I build simulators. CEO of <b>Veridien</b>, co-founder of <b>Lazzco Rocketry</b>.</p>
+    <p>Chemistry pre-med at <b>Cornell</b>. Summer 2026 at <b>Harvard Medical School</b>.</p>
+    <p><a class="mail" href="mailto:zoe2@cornell.edu">zoe2@cornell.edu</a></p>
+    <ul class="awards">
+      <li><svg><use href="#trophy"/></svg>1st place, Panasci Entrepreneurship Competition ($25,000)</li>
+      <li><svg><use href="#trophy"/></svg>Featured on WKBW Channel 7 News</li>
+      <li><svg><use href="#trophy"/></svg>Featured by Cornell Engineering</li>
+      <li><svg><use href="#trophy"/></svg>Mentored a top-12 university rocketry team (100+ teams)</li>
+    </ul>
+  </aside>
+
+  <main>
+    <article class="card">
+      <div class="hero"><video src="media/veridien-film.mp4" poster="media/veridien-film-poster.webp" autoplay muted loop playsinline aria-label="Veridien simulator film"></video></div>
+      <div class="meta">
+        <div class="row"><h2>Veridien</h2><a href="https://veridienlabs.org" target="_blank" rel="noopener">veridienlabs.org &#8599;</a></div>
+        <p>I started building surgical simulators for research and working with the Top Gun Surgical group at Cornell, and noticed a gap in how surgeons are trained. So I built Veridien. At Harvard Medical School in summer 2026 I learned MRI and CT patient segmentation and how to turn scans into 3D models, skills I brought straight back to Veridien.</p>
+      </div>
+      <div class="tiles">
+        <div class="full"><iframe src="https://www.youtube-nocookie.com/embed/6rylRnpsoUY?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=6rylRnpsoUY&amp;playsinline=1&amp;rel=0" title="Myomectomy on the Veridien simulator" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <a class="wide" href="media/slicer-segmentation.webp" target="_blank"><img src="media/slicer-segmentation.webp" alt="MRI segmented into organs with a 3D model in 3D Slicer" loading="lazy"></a>
+        <a class="wide" href="media/veridien-app.webp" target="_blank"><img src="media/veridien-app.webp" alt="Veridien guided walkthrough app" loading="lazy"></a>
+        <a class="wide" href="media/veridien-scope.webp" target="_blank"><img src="media/veridien-scope.webp" alt="Laparoscope view of a fibroid on the hydrogel uterus" loading="lazy"></a>
+        <a class="wide" href="media/veridien-phantom.webp" target="_blank"><img src="media/veridien-phantom.webp" alt="Cutting a hydrogel organ phantom" loading="lazy"></a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="hero"><img src="media/propellant-mix.webp" alt="Mixing rocket propellant in the garage" style="object-position:50% 42%"></div>
+      <div class="meta">
+        <div class="row"><h2>Lazzco Rocketry</h2></div>
+        <p>I started building rockets in high school, then pivoted to flying larger high-power rockets. That turned into Lazzco Rocketry, our startup making molded rocket-motor casings, which won the 2026 Panasci Technology Entrepreneurship Competition.</p>
+      </div>
+      <div class="tiles">
+        <a class="wide" href="media/panasci.webp" target="_blank"><img src="media/panasci.webp" alt="Lazzco Rocketry winning first place at Panasci 2026" loading="lazy" style="object-position:50% 40%"></a>
+        <a class="wide" href="media/rocket-build.webp" target="_blank"><img src="media/rocket-build.webp" alt="A high-power rocket on sawhorses" loading="lazy" style="object-position:50% 62%"></a>
+        <div class="full"><video src="media/lazzco-ad.mp4" poster="media/lazzco-closure.webp" autoplay muted loop playsinline preload="metadata" aria-label="Lazzco 29 mm casing film"></video></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="hero"><iframe src="https://player.vimeo.com/video/855848678?h=c340ca0f1d&amp;background=1" title="737 cockpit" loading="lazy" allow="autoplay; fullscreen; picture-in-picture"></iframe></div>
+      <div class="meta">
+        <div class="row"><h2>Boeing 737 Cockpit</h2><a href="build-log.html">Build log &rarr;</a></div>
+        <p>I started my 737 cockpit project after visiting a 737 simulator in Florida, and it has been my passion for flight-simulation engineering ever since. The first model ran on FSX. The newest version runs P3D with the PMDG 737 and mimics almost all of the real aircraft's systems, from an overhead panel wired to Arduinos to a touchscreen FMC.</p>
+      </div>
+      <div class="tiles">
+        <div class="wide"><iframe src="https://www.youtube-nocookie.com/embed/NtsLjHPd94A?rel=0" title="737 cockpit video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="wide"><iframe src="https://player.vimeo.com/video/856091464?h=ae66dac1e5&amp;title=0&amp;byline=0&amp;portrait=0" title="737 cockpit flight" loading="lazy" allow="fullscreen; picture-in-picture"></iframe></div>
+        <a href="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/70457993098--C80B3FA5-1D7E-4463-AD0F-F7B8593A4.jpg" target="_blank"><img src="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/70457993098--C80B3FA5-1D7E-4463-AD0F-F7B8593A4.jpg/:/rs=w:700,cg:true,m" alt="Overhead panel" loading="lazy"></a>
+        <a href="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/IMG-1650.jpg" target="_blank"><img src="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/IMG-1650.jpg/:/rs=w:700,cg:true,m" alt="Cockpit displays" loading="lazy"></a>
+        <a href="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/IMG-1658.jpg" target="_blank"><img src="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/IMG-1658.jpg/:/rs=w:700,cg:true,m" alt="Throttle quadrant" loading="lazy"></a>
+      </div>
+    </article>
+  </main>
+  <footer>&copy; 2026 Zaid Elnasser</footer>
+</div>
+</body>
+</html>

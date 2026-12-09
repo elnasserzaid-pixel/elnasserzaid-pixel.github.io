@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zaid Elnasser 737 Flight Simulator Project</title>
+<meta name="description" content="How I built a working Boeing 737 cockpit: main instrument panel, overhead panel, glare shield, FMC, throttle quadrant and shell.">
+<link rel="icon" href="media/zaid.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Mulish:wght@400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#5e5e5e;font:16px/24px Quicksand,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+img,iframe{display:block;max-width:100%;border:0}
+a{color:#3f6fa1}
+.top{background:#333;position:relative;padding:24px 24px 26px;text-align:center}
+.top h3{margin:0 auto;max-width:420px;font:400 22px/1.25 Quicksand,Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#a9a9a9}
+.back{position:absolute;left:24px;top:50%;transform:translateY(-50%);color:#a9a9a9;text-decoration:none;font-size:14px;letter-spacing:1px}
+.back:hover{color:#fff}
+.hero{background:#9c968c;padding-bottom:56px}
+.video{position:relative;aspect-ratio:16/9;width:100%}
+.video iframe{position:absolute;inset:0;width:100%;height:100%}
+.hero h1{margin:56px auto 0;max-width:760px;padding:0 24px;text-align:center;font:400 44px/1.25 Mulish,Arial,sans-serif;letter-spacing:1px;color:#161616}
+.about{padding:56px 24px 80px}
+.about h2{margin:0 0 40px;text-align:center;font:400 22px/1.25 Quicksand,Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#595959}
+.row{max-width:1112px;margin:0 auto 48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.row .media img,.row .media iframe{width:100%}
+.crop{aspect-ratio:2/1;object-fit:cover}
+.txt{text-align:center;padding:0 24px}
+.txt h4{margin:0 0 20px;font:700 16px/1.5 Quicksand,Arial,sans-serif;color:#1b1b1b}
+.txt p{margin:0 0 20px}
+.row.flip .media{order:2}
+footer{background:#333;color:#a9a9a9;font-size:12px;line-height:18px;text-transform:uppercase;letter-spacing:1px;padding:40px 24px;text-align:center}
+@media (max-width:767px){
+  .top{padding:20px 16px}.back{position:static;transform:none;display:block;margin-bottom:10px}
+  .hero h1{font-size:32px;margin-top:36px}
+  .row{grid-template-columns:minmax(0,1fr);gap:24px}
+  .row.flip .media{order:0}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="back" href="index.html">&larr; Zaid Elnasser</a>
+  <h3>Zaid Elnasser 737 Flight Simulator Project</h3>
+</header>
+
+<section class="hero">
+  <div class="video"><iframe src="https://player.vimeo.com/video/855848678?h=c340ca0f1d&amp;background=1" title="737 cockpit" allow="autoplay; fullscreen; picture-in-picture"></iframe></div>
+  <h1>Welcome to Zaid Elnasser 737 Flight Simulator Project</h1>
+</section>
+
+<section class="about">
+  <h2>About the project</h2>
+
+  <div class="row">
+    <div class="media"><img src="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/image_67160321.JPG/:/cr=t:31.25%25,l:0%25,w:100%25,h:37.5%25/rs=w:1200,h:600,cg:true" alt="Cockpit with illuminated flight instruments and controls."></div>
+    <div class="txt"><p>I started my 737 cockpit project 7 years ago when I was first inspired by a 737 Simulator I visited in Florida. Ever since then I have embraced a passion in the engineering of flight simulation.</p></div>
+  </div>
+
+  <div class="row flip">
+    <div class="media"><iframe src="https://www.youtube-nocookie.com/embed/NtsLjHPd94A?rel=0" title="737 Flight Simulator" style="aspect-ratio:532/274" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <div class="txt"><p>It took me 3 years to build the first model of my 737 simulator. The first model was ran on FSX, and did not mock many of the 737 systems I have now. I completed this version before my freshman year of high school in 2020.</p></div>
+  </div>
+
+  <div class="row">
+    <div class="media"><img src="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/IMG-1650.jpg/:/cr=t:16.67%25,l:0%25,w:100%25,h:66.67%25/rs=w:1200,h:600,cg:true" alt="Commercial aircraft cockpit control panel with illuminated displays." loading="lazy"></div>
+    <div class="txt"><p>The newest version of my 737 simulator, almost entirely, mimics the systems of the actual 737. The software was also transitioned from FSX to P3D, and now uses the PMDG Aircraft rather than the default 737, from FSX.</p></div>
+  </div>
+
+  <div class="row flip">
+    <div class="media"><a href="https://buildaboeing.com/2013/04/15/mip-panel/" target="_blank" rel="noopener"><img src="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/IMG-0694.jpg/:/cr=t:31.25%25,l:0%25,w:100%25,h:37.5%25/rs=w:1200,h:600,cg:true" alt="Assembling the main instrument panel stand with a power drill." loading="lazy"></a></div>
+    <div class="txt"><h4>Main Instrument Panel Stand Build</h4><p>The MIP, Main Instrument Panel, and stand was built from MDF wood available at any local hardware store. I used the already-created blueprints from a website called Build a Boeing.</p><p><a href="https://buildaboeing.com/2013/04/15/mip-panel/" target="_blank" rel="noopener">https://buildaboeing.com/2013/04/15/mip-panel/</a></p></div>
+  </div>
+
+  <div class="row">
+    <div class="media"><img src="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/70365090389--74E1E7C9-37EC-4F04-8058-658D89D05.jpg/:/cr=t:16.67%25,l:0%25,w:100%25,h:66.67%25/rs=w:1200,h:600,cg:true" alt="Gray control panel on a wooden workbench with tools." loading="lazy"></div>
+    <div class="txt"><h4>Main Instrument Panel Stand Build</h4><p>The MIP, Main Instrument Panel, stand was built from MDF wood from any local hardware store. I used the already created blue prints from Build a Boeing</p></div>
+  </div>
+
+  <div class="row flip">
+    <div class="media"><img src="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/IMG-1073.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1200,cg:true" alt="Overhead panel" loading="lazy"></div>
+    <div class="txt"><h4>Overhead Panel</h4><p>The Overhead Panel was built and shipped overseas from Brazil. This is because the laser cutter I owned, was not optimal to make the precision lettering I needed. Once the Overhead arrived it took me several months to wire all the buttons, switches, and led lights to Arduino boards that I could therefore use to control the simulator. The overhead contains 4 Arduino Mega and 3 additional USB circuit boards. The program I used to code all the hardware was Mobiflight.</p></div>
+  </div>
+
+  <div class="row">
+    <div class="media"><img src="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/70457993098--C80B3FA5-1D7E-4463-AD0F-F7B8593A4.jpg/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1200,cg:true" alt="Glare shield" loading="lazy"></div>
+    <div class="txt"><h4>Glare shield</h4><p>The glare shield contains an MCP panel purchased from Turkey, and 2 efis panel kits that I coded with an Arduino Mega, using Mobiflight. I used superglue to mount the panels in place, and a thin sheet of wall board to create the upper cover for the glare shield.</p></div>
+  </div>
+
+  <div class="row flip">
+    <div class="media"><iframe src="https://player.vimeo.com/video/856091464?h=ae66dac1e5&amp;title=0&amp;portrait=0&amp;byline=0&amp;badge=0" title="Touchscreen FMC" style="aspect-ratio:532/620" loading="lazy" allow="fullscreen; picture-in-picture"></iframe></div>
+    <div class="txt"><h4>Multifunction Display and FMC</h4><p>I needed to create a cost effective FMC and Multifunction Display that would be able to carry out the same functions as the actual 737. I decided to make the FMC touchscreen, by taking a touch screen monitor and laser cutting the holes for the DMC and MFD.</p></div>
+  </div>
+
+  <div class="row">
+    <div class="media"><img src="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/IMG-1657.jpg/:/cr=t:21.8%25,l:0%25,w:100%25,h:56.39%25/rs=w:1200,h:902,cg:true" alt="Throttle quadrant" loading="lazy"></div>
+    <div class="txt"><h4>Throttle Quadrant</h4><p>The Throttle Quadrant was also built in Brazil. I spent a few weeks wiring all the potentiometers and switches to a USB card which uses FSUPIC to communicate with the simulator.</p></div>
+  </div>
+
+  <div class="row flip">
+    <div class="media"><img src="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/IMG-1658.jpg/:/cr=t:31.25%25,l:0%25,w:100%25,h:37.5%25/rs=w:1200,h:600,cg:true" alt="The shell" loading="lazy"></div>
+    <div class="txt"><h4>The Shell</h4><p>The shell of the cockpit is made from wall paneling, which makes easy for cutting and shaping. The wall paneling is mounted to a frame which hangs the overhead panel above the simulator. I then used latex paint to make the cockpit the realistic grey color similar to the actual 737.</p></div>
+  </div>
+
+  <div class="row">
+    <div class="media"><a href="https://tinyurl.com/2ppu73nd" target="_blank" rel="noopener"><img src="https://img1.wsimg.com/isteam/ip/5f9f9a9c-7bb1-4d29-9d5c-c34c43e96270/Screenshot%202023-08-19%20234619.png/:/cr=t:6%25,l:0%25,w:100%25,h:87.99%25/rs=w:1200,h:1600,cg:true" alt="Book cover: A Beginners Guide to Flight Simulation" loading="lazy"></a></div>
+    <div class="txt"><h4>Book: A Beginners Guide to Flight Simulation</h4><p>If you are interested on an overall view on flight simulation including all the types of flight simulators, the history of flight simulation, types of hardware, etc. Check out my book A Beginners Guide to Flight Simulation.</p><p><a href="https://tinyurl.com/2ppu73nd" target="_blank" rel="noopener">https://tinyurl.com/2ppu73nd</a></p></div>
+  </div>
+</section>
+
+<footer>Copyright &copy; 2026 Zaid Elnasser 737 Flight Simulator Project - All Rights Reserved.</footer>
+</body>
+</html>
